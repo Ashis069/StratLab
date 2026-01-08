@@ -4,6 +4,9 @@
 StratLab is a  Python project that fetches market data from public APIs, performs time-series analytics, generates trading signals, backtests strategies, and visualizes results using Streamlit.
 
 ---
+## 🚀 Live Demo
+You can access the live version of the application here:
+**[StratLab Web App](https://stratlab-bswxptlnnqgdnrmhngsoed.streamlit.app/)**
 
 ## 🔹 Features
 
